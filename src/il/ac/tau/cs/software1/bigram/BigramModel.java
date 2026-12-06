@@ -184,6 +184,7 @@ public class BigramModel {
      * @post: if sentence is probable, according to the model, $ret = true, else, $ret = false
      */
     public boolean isLegalSentence(String sentence) { // Question 5
+        if(sentence.equals("")) return true;
         String[] words = sentence.split(" ");
         int[] wordIdxs = new int[words.length];
         for(int i = 0;i < words.length;i++){
